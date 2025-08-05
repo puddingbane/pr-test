@@ -1,0 +1,14 @@
+name: Dummy Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  dummy:
+    name: dummy-status
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Dummy status OK"
